@@ -28,7 +28,9 @@ class MainActivity : AppCompatActivity() {
     companion object {
         // Used to load the 'hooklayer' library on application startup.
         init {
-            System.loadLibrary("hooklayer")
+            System.loadLibrary("fib_native")
+
+            System.loadLibrary("hook_installer")
         }
     }
 }
