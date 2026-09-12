@@ -2,7 +2,7 @@
 #include <string>
 #include <format>
 
-static int fibonacci(int n) {
+extern "C" int fibonacci(int n) {
     int i =0, j = 1;
     int r=0;
     for (size_t c=0;c<n;c++) {

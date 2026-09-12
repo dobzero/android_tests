@@ -2,9 +2,14 @@
   <dictionary name="project">
     <words>
       <w>addr</w>
+      <w>adrp</w>
+      <w>cbnz</w>
       <w>hooklayer</w>
+      <w>ldrsw</w>
+      <w>mmap</w>
       <w>movk</w>
       <w>movz</w>
+      <w>tbnz</w>
     </words>
   </dictionary>
 </component>
