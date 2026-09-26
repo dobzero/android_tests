@@ -7,6 +7,8 @@
       <w>adrp</w>
       <w>cbnz</w>
       <w>hooklayer</w>
+      <w>immhi</w>
+      <w>immlo</w>
       <w>ldrsw</w>
       <w>mmap</w>
       <w>movk</w>

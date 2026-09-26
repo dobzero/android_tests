@@ -2,7 +2,8 @@
 cmake_minimum_required(VERSION 4.0)
 
 project(fib_native)
-add_library(fib_native SHARED native-lib.cpp)
+enable_language(ASM)
+add_library(fib_native SHARED native-lib.cpp trouble.asm)
 
 add_library(hook_installer SHARED hook_layer_installer.cpp)
 

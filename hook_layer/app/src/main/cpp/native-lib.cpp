@@ -20,12 +20,16 @@ void *unused
     return fib_addr ? JNI_VERSION_1_6 : JNI_ERR;
 }
 
+extern "C" void trouble();
+
 extern "C" JNIEXPORT jstring JNICALL
 Java_com_tests_hooklayer_MainActivity_stringFromJNI(JNIEnv* env, jobject) {
     size_t j=0;
     for (size_t i=0; i<100; i++) {
         j++;
     }
+    void (*trouble_addr)() = trouble;
+    trouble_addr();
 
     const auto result = std::format("fibonacci value: {}", fibonacci(10));
     return env->NewStringUTF(result.c_str());
